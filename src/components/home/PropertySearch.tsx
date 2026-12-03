@@ -27,7 +27,7 @@ const BUDGETS = [
 ] as const;
 
 const fieldClass =
-  "w-full rounded-sm border border-cloud bg-white px-3 py-2.5 text-sm text-navy outline-none transition focus:border-royal focus:ring-2 focus:ring-royal/20";
+  "w-full min-w-0 rounded-sm border border-cloud bg-white px-3 py-2.5 text-base text-navy outline-none transition focus:border-royal focus:ring-2 focus:ring-royal/20 sm:text-sm";
 
 export function PropertySearch() {
   const router = useRouter();
@@ -48,11 +48,11 @@ export function PropertySearch() {
   return (
     <form
       onSubmit={onSubmit}
-      className="w-full max-w-4xl border border-white/20 bg-white/95 p-3 shadow-[0_24px_60px_-28px_rgba(10,16,40,0.65)] backdrop-blur-md sm:p-4"
+      className="w-full max-w-4xl min-w-0 border border-white/25 bg-white/96 p-3 shadow-[0_28px_70px_-30px_rgba(10,16,40,0.72)] backdrop-blur-md sm:p-4"
       aria-label="Property search"
     >
-      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-[1.1fr_1.1fr_1.1fr_auto]">
-        <label className="block">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-[1.1fr_1.1fr_1.1fr_auto]">
+        <label className="block min-w-0">
           <span className="mb-1.5 block text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-navy/55">
             City
           </span>
@@ -70,7 +70,7 @@ export function PropertySearch() {
           </select>
         </label>
 
-        <label className="block">
+        <label className="block min-w-0">
           <span className="mb-1.5 block text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-navy/55">
             Property type
           </span>
@@ -88,7 +88,7 @@ export function PropertySearch() {
           </select>
         </label>
 
-        <label className="block">
+        <label className="block min-w-0 sm:col-span-2 lg:col-span-1">
           <span className="mb-1.5 block text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-navy/55">
             Budget
           </span>
@@ -106,10 +106,10 @@ export function PropertySearch() {
           </select>
         </label>
 
-        <div className="flex items-end">
+        <div className="flex min-w-0 items-end sm:col-span-2 lg:col-span-1">
           <button
             type="submit"
-            className="inline-flex w-full items-center justify-center gap-2 rounded-sm bg-navy px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-navy-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy lg:min-w-[9.5rem]"
+            className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-sm bg-navy px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-navy-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy lg:min-w-[9.5rem]"
           >
             <Search className="h-4 w-4" aria-hidden />
             Search

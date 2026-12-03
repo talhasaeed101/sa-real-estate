@@ -86,7 +86,7 @@ export function PropertiesExplorer() {
   }, [syncUrl]);
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-12 lg:px-8 lg:py-14">
+    <div className="mx-auto max-w-7xl px-3 py-8 sm:px-6 sm:py-12 lg:px-8 lg:py-14">
       <PropertyFilters
         filters={filters}
         resultCount={results.length}
@@ -95,11 +95,11 @@ export function PropertiesExplorer() {
         onReset={resetFilters}
       />
 
-      <div className="mt-8 sm:mt-10">
+      <div className="mt-8 min-w-0 sm:mt-10">
         {results.length === 0 ? (
           <PropertiesEmptyState onReset={resetFilters} />
         ) : (
-          <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+          <div className="grid grid-cols-1 gap-5 sm:gap-6 md:grid-cols-2 xl:grid-cols-3">
             {results.map((property, index) => (
               <PropertyListingCard
                 key={property.id}

@@ -26,14 +26,14 @@ export function OfficeShowcase() {
 
   return (
     <section className="bg-white py-16 sm:py-20 lg:py-24">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
         <div className="grid items-start gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:gap-14">
           <Reveal>
-            <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.28em] text-royal">
+            <div className="min-w-0">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-royal sm:tracking-[0.28em]">
                 Our Office
               </p>
-              <h2 className="mt-3 max-w-xl font-display text-3xl leading-tight text-navy sm:text-4xl lg:text-[2.75rem]">
+              <h2 className="mt-3 max-w-xl break-words font-display text-[1.75rem] leading-tight text-navy sm:text-4xl lg:text-[2.75rem]">
                 A Place Where Your Property Journey Begins.
               </h2>
               <p className="mt-5 max-w-xl text-base leading-relaxed text-slate sm:text-lg">
@@ -58,6 +58,7 @@ export function OfficeShowcase() {
 
               <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <WhatsAppButton
+                  className="w-full sm:w-auto"
                   label="WhatsApp Us"
                   message={`Hello ${SITE.shortName}, I would like to visit your office in Gulberg Greens or discuss a property requirement.`}
                 />
@@ -65,7 +66,7 @@ export function OfficeShowcase() {
                   href={mapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-sm border border-navy/15 bg-white px-5 py-2.5 text-sm font-semibold text-navy transition hover:border-royal hover:text-royal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal"
+                  className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-sm border border-navy/15 bg-white px-5 py-2.5 text-sm font-semibold text-navy transition hover:border-royal hover:text-royal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal sm:w-auto"
                 >
                   Get Directions
                   <ExternalLink className="h-4 w-4" aria-hidden />

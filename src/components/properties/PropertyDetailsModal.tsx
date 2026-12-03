@@ -60,9 +60,9 @@ export function PropertyDetailsModal({
             animate={{ opacity: 1, y: 0 }}
             exit={reduceMotion ? undefined : { opacity: 0, y: 16 }}
             transition={{ duration: 0.28, ease: "easeOut" }}
-            className="relative z-10 flex max-h-[92vh] w-full max-w-3xl flex-col overflow-hidden bg-white shadow-2xl sm:rounded-sm"
+            className="relative z-10 flex max-h-[min(92dvh,92vh)] w-full max-w-3xl flex-col overflow-hidden bg-white shadow-2xl sm:rounded-sm"
           >
-            <div className="relative aspect-[16/10] w-full shrink-0">
+            <div className="relative aspect-[16/10] max-h-[36vh] w-full shrink-0 sm:max-h-none">
               <Image
                 src={property.image}
                 alt={property.imageAlt}
@@ -74,7 +74,7 @@ export function PropertyDetailsModal({
               <button
                 type="button"
                 onClick={onClose}
-                className="absolute right-3 top-3 inline-flex h-10 w-10 items-center justify-center rounded-sm bg-white/95 text-navy transition hover:bg-white"
+                className="absolute right-3 top-3 inline-flex h-11 w-11 items-center justify-center rounded-sm bg-white/95 text-navy transition hover:bg-white"
                 aria-label="Close"
               >
                 <X className="h-5 w-5" />
@@ -84,19 +84,19 @@ export function PropertyDetailsModal({
               </span>
             </div>
 
-            <div className="overflow-y-auto p-5 sm:p-7">
+            <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain p-4 sm:p-7">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-royal">
                 For {property.purpose} · {property.propertyType}
               </p>
               <h2
                 id="property-details-title"
-                className="mt-2 font-display text-3xl text-navy sm:text-4xl"
+                className="mt-2 break-words font-display text-2xl text-navy sm:text-4xl"
               >
                 {property.title}
               </h2>
-              <p className="mt-3 inline-flex items-center gap-2 text-sm text-slate">
-                <MapPin className="h-4 w-4 text-royal" aria-hidden />
-                {property.locationLabel}
+              <p className="mt-3 inline-flex items-start gap-2 text-sm text-slate">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-royal" aria-hidden />
+                <span>{property.locationLabel}</span>
               </p>
               <p className="mt-3 text-lg font-semibold text-royal">
                 {property.priceLabel}
@@ -128,14 +128,14 @@ export function PropertyDetailsModal({
                 This is sample / demo content for website presentation. It is not
                 an actual listing from {SITE.name}.
               </p>
+            </div>
 
-              <div className="mt-6">
-                <WhatsAppButton
-                  className="w-full sm:w-auto"
-                  label="Inquire about similar properties"
-                  message={`Hello ${SITE.shortName}, I reviewed the sample listing “${property.title}” and would like guidance on similar ${property.propertyType.toLowerCase()} options in ${property.city}.`}
-                />
-              </div>
+            <div className="shrink-0 border-t border-cloud bg-white p-4 sm:p-5">
+              <WhatsAppButton
+                className="w-full"
+                label="Inquire about similar properties"
+                message={`Hello ${SITE.shortName}, I reviewed the sample listing “${property.title}” and would like guidance on similar ${property.propertyType.toLowerCase()} options in ${property.city}.`}
+              />
             </div>
           </motion.div>
         </motion.div>

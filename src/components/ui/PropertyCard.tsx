@@ -24,9 +24,9 @@ export function PropertyCard({ property, index = 0 }: PropertyCardProps) {
       whileInView={animateIn ? { opacity: 1, y: 0 } : undefined}
       viewport={{ once: true, amount: 0.25 }}
       transition={{ duration: 0.5, delay: index * 0.08, ease: "easeOut" }}
-      className="group flex h-full flex-col overflow-hidden border border-cloud bg-white shadow-[0_18px_40px_-28px_rgba(36,24,60,0.45)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_48px_-24px_rgba(36,24,60,0.5)]"
+      className="group flex h-full min-w-0 flex-col overflow-hidden border border-cloud bg-white shadow-[0_18px_40px_-28px_rgba(36,24,60,0.45)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_48px_-24px_rgba(36,24,60,0.5)]"
     >
-      <div className="relative aspect-[4/3] overflow-hidden">
+      <div className="relative aspect-[4/3] w-full overflow-hidden">
         <Image
           src={property.image}
           alt={property.imageAlt}
@@ -43,12 +43,12 @@ export function PropertyCard({ property, index = 0 }: PropertyCardProps) {
         </span>
       </div>
 
-      <div className="flex flex-1 flex-col p-5 sm:p-6">
+      <div className="flex min-w-0 flex-1 flex-col p-4 sm:p-6">
         <div className="flex items-start gap-2 text-sm text-slate">
           <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-royal" aria-hidden />
-          <span>{property.locationLabel}</span>
+          <span className="min-w-0 break-words">{property.locationLabel}</span>
         </div>
-        <h3 className="mt-3 font-display text-2xl leading-snug text-navy">
+        <h3 className="mt-3 break-words font-display text-xl leading-snug text-navy sm:text-2xl">
           {property.title}
         </h3>
         <p className="mt-2 text-sm font-medium text-royal">{property.priceLabel}</p>

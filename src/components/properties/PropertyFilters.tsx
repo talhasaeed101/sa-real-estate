@@ -20,7 +20,7 @@ type PropertyFiltersProps = {
 };
 
 const fieldClass =
-  "w-full rounded-sm border border-cloud bg-white px-3 py-2.5 text-sm text-navy outline-none transition focus:border-royal focus:ring-2 focus:ring-royal/20";
+  "w-full min-w-0 rounded-sm border border-cloud bg-white px-3 py-2.5 text-base text-navy outline-none transition focus:border-royal focus:ring-2 focus:ring-royal/20 sm:text-sm";
 
 export function PropertyFilters({
   filters,
@@ -61,7 +61,7 @@ export function PropertyFilters({
 
   return (
     <section
-      className="border border-cloud bg-white p-4 shadow-[0_18px_40px_-32px_rgba(36,24,60,0.45)] sm:p-5"
+      className="min-w-0 border border-cloud bg-white p-3 shadow-[0_18px_40px_-32px_rgba(36,24,60,0.45)] sm:p-5"
       aria-label="Property filters"
     >
       <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
@@ -77,8 +77,8 @@ export function PropertyFilters({
         </div>
       </div>
 
-      <div className="mt-5 grid gap-3 md:grid-cols-2 xl:grid-cols-5">
-        <label className="block">
+      <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-5">
+        <label className="block min-w-0">
           <span className="mb-1.5 block text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-navy/55">
             City
           </span>
@@ -97,7 +97,7 @@ export function PropertyFilters({
           </select>
         </label>
 
-        <label className="block">
+        <label className="block min-w-0">
           <span className="mb-1.5 block text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-navy/55">
             Property type
           </span>
@@ -119,7 +119,7 @@ export function PropertyFilters({
           </select>
         </label>
 
-        <label className="block">
+        <label className="block min-w-0">
           <span className="mb-1.5 block text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-navy/55">
             Purpose
           </span>
@@ -141,7 +141,7 @@ export function PropertyFilters({
           </select>
         </label>
 
-        <label className="block">
+        <label className="block min-w-0">
           <span className="mb-1.5 block text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-navy/55">
             Budget
           </span>
@@ -163,7 +163,7 @@ export function PropertyFilters({
           </select>
         </label>
 
-        <label className="block md:col-span-2 xl:col-span-1">
+        <label className="block min-w-0 sm:col-span-2 xl:col-span-1">
           <span className="mb-1.5 block text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-navy/55">
             Search
           </span>
@@ -188,7 +188,7 @@ export function PropertyFilters({
           type="button"
           onClick={onReset}
           className={cn(
-            "inline-flex items-center justify-center gap-2 rounded-sm border border-navy/15 bg-white px-5 py-2.5 text-sm font-semibold text-navy transition hover:border-royal hover:text-royal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal",
+            "inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-sm border border-navy/15 bg-white px-5 py-2.5 text-sm font-semibold text-navy transition hover:border-royal hover:text-royal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal sm:w-auto",
           )}
         >
           <RotateCcw className="h-4 w-4" aria-hidden />
@@ -197,7 +197,7 @@ export function PropertyFilters({
         <button
           type="button"
           onClick={onSearch}
-          className="inline-flex items-center justify-center gap-2 rounded-sm bg-royal px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-royal-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal"
+          className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-sm bg-royal px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-royal-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal sm:w-auto"
         >
           <Search className="h-4 w-4" aria-hidden />
           Search

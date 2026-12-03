@@ -10,8 +10,8 @@ type BrandLogoProps = {
 };
 
 const SIZE_CLASS = {
-  nav: "h-12 w-auto sm:h-14",
-  footer: "h-14 w-auto sm:h-16",
+  nav: "h-10 w-auto max-w-[9.5rem] sm:h-12 sm:max-w-none md:h-14",
+  footer: "h-12 w-auto max-w-[11rem] sm:h-14 sm:max-w-none md:h-16",
 } as const;
 
 export function BrandLogo({

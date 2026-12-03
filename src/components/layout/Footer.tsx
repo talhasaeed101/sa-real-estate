@@ -12,11 +12,11 @@ import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 export function Footer() {
   return (
     <footer className="mt-auto border-t border-white/10 bg-navy text-white">
-      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-[1.3fr_1fr_1.2fr] lg:px-8 lg:py-16">
-        <div>
+      <div className="mx-auto grid max-w-7xl gap-10 px-3 py-12 sm:px-6 md:grid-cols-[1.3fr_1fr_1.2fr] lg:px-8 lg:py-16">
+        <div className="min-w-0">
           <Link
             href="/"
-            className="inline-flex rounded-sm bg-white p-2"
+            className="inline-flex max-w-full rounded-sm bg-white p-2"
             aria-label={`${SITE.name} — Home`}
           >
             <BrandLogo size="footer" />
@@ -88,14 +88,14 @@ export function Footer() {
           </a>
 
           <div className="mt-5">
-            <WhatsAppButton />
+            <WhatsAppButton className="w-full sm:w-auto" />
           </div>
         </div>
       </div>
 
       <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-5 text-xs text-white/45 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
-          <p>© 2026 {SITE.name}. All rights reserved.</p>
+        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-3 py-5 text-xs leading-relaxed text-white/45 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+          <p className="break-words">© 2026 {SITE.name}. All rights reserved.</p>
           <p>Islamabad &amp; Rawalpindi, Pakistan</p>
         </div>
       </div>

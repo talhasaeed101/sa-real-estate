@@ -11,7 +11,7 @@ export function ContactSection() {
       id="contact"
       className="border-t border-cloud bg-gradient-to-b from-mist to-white py-16 sm:py-20 lg:py-24"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
         <Reveal>
           <SectionHeading
             eyebrow="Contact"
@@ -20,9 +20,9 @@ export function ContactSection() {
           />
         </Reveal>
 
-        <div className="mt-10 grid gap-8 lg:mt-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">
+        <div className="mt-10 grid grid-cols-1 gap-8 lg:mt-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">
           <Reveal>
-            <div className="border border-cloud bg-white p-6 sm:p-7">
+            <div className="min-w-0 border border-cloud bg-white p-4 sm:p-7">
               <h3 className="font-display text-2xl text-navy">
                 Prefer a direct conversation?
               </h3>
@@ -53,6 +53,7 @@ export function ContactSection() {
 
               <div className="mt-6">
                 <WhatsAppButton
+                  className="w-full sm:w-auto"
                   label="Chat on WhatsApp"
                   message={`Hello ${SITE.shortName}, I would like to inquire about your real estate services in ${SITE.markets.join(" and ")}.`}
                 />

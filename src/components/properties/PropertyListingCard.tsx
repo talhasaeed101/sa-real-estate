@@ -29,9 +29,9 @@ export function PropertyListingCard({
       initial={animateIn ? { opacity: 0, y: 24 } : false}
       animate={animateIn ? { opacity: 1, y: 0 } : undefined}
       transition={{ duration: 0.45, delay: index * 0.05, ease: "easeOut" }}
-      className="group flex h-full flex-col overflow-hidden border border-cloud bg-white shadow-[0_18px_40px_-28px_rgba(36,24,60,0.45)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_48px_-24px_rgba(36,24,60,0.5)]"
+      className="group flex h-full min-w-0 flex-col overflow-hidden border border-cloud bg-white shadow-[0_18px_40px_-28px_rgba(36,24,60,0.45)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_48px_-24px_rgba(36,24,60,0.5)]"
     >
-      <div className="relative aspect-[4/3] overflow-hidden">
+      <div className="relative aspect-[4/3] w-full overflow-hidden">
         <Image
           src={property.image}
           alt={property.imageAlt}
@@ -56,13 +56,13 @@ export function PropertyListingCard({
         </span>
       </div>
 
-      <div className="flex flex-1 flex-col p-5 sm:p-6">
+      <div className="flex min-w-0 flex-1 flex-col p-4 sm:p-6">
         <div className="flex items-start gap-2 text-sm text-slate">
           <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-royal" aria-hidden />
-          <span>{property.locationLabel}</span>
+          <span className="min-w-0 break-words">{property.locationLabel}</span>
         </div>
 
-        <h3 className="mt-3 font-display text-2xl leading-snug text-navy">
+        <h3 className="mt-3 break-words font-display text-xl leading-snug text-navy sm:text-2xl">
           {property.title}
         </h3>
         <p className="mt-2 text-sm font-semibold text-royal">{property.priceLabel}</p>
@@ -90,17 +90,17 @@ export function PropertyListingCard({
           Sample / demo presentation only. Not actual {SITE.shortName} inventory.
         </p>
 
-        <div className="mt-auto flex flex-col gap-2 pt-5 sm:flex-row">
+        <div className="mt-auto flex flex-col gap-2 pt-5">
           <button
             type="button"
             onClick={() => onViewDetails(property)}
-            className="inline-flex flex-1 items-center justify-center gap-2 rounded-sm border border-navy/15 bg-white px-4 py-2.5 text-sm font-semibold text-navy transition hover:border-royal hover:text-royal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal"
+            className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-sm border border-navy/15 bg-white px-4 py-2.5 text-sm font-semibold text-navy transition hover:border-royal hover:text-royal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal"
           >
             <Eye className="h-4 w-4" aria-hidden />
             View Details
           </button>
           <WhatsAppButton
-            className="flex-1"
+            className="w-full"
             label="WhatsApp Inquiry"
             message={`Hello ${SITE.shortName}, I am inquiring about a similar ${property.propertyType.toLowerCase()} (${property.purpose === "Sale" ? "for sale" : "for rent"}) near ${property.city}. I saw the sample listing “${property.title}” on your website.`}
           />

@@ -1,10 +1,10 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { MessageCircle } from "lucide-react";
 import { PROPERTY_INTEREST_OPTIONS } from "@/data/about";
 import { SITE, getWhatsAppUrl } from "@/lib/constants";
 import { cn } from "@/lib/utils";
+import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 
 type FormState = {
   name: string;
@@ -23,7 +23,7 @@ const INITIAL: FormState = {
 };
 
 const fieldClass =
-  "w-full rounded-sm border border-cloud bg-white px-3 py-2.5 text-sm text-navy outline-none transition focus:border-royal focus:ring-2 focus:ring-royal/20";
+  "w-full min-w-0 rounded-sm border border-cloud bg-white px-3 py-2.5 text-base text-navy outline-none transition focus:border-royal focus:ring-2 focus:ring-royal/20 sm:text-sm";
 
 function validate(values: FormState): FormErrors {
   const errors: FormErrors = {};
@@ -89,11 +89,11 @@ export function ContactInquiryForm() {
     <form
       onSubmit={onSubmit}
       noValidate
-      className="border border-cloud bg-white p-5 shadow-[0_18px_40px_-32px_rgba(36,24,60,0.45)] sm:p-7"
+      className="min-w-0 border border-cloud bg-white p-4 shadow-[0_18px_40px_-32px_rgba(36,24,60,0.45)] sm:p-7"
       aria-describedby="inquiry-whatsapp-note"
     >
-      <div className="grid gap-4 sm:grid-cols-2">
-        <label className="block sm:col-span-1">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <label className="block min-w-0 sm:col-span-1">
           <span className="mb-1.5 block text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-navy/55">
             Name
           </span>
@@ -116,7 +116,7 @@ export function ContactInquiryForm() {
           ) : null}
         </label>
 
-        <label className="block sm:col-span-1">
+        <label className="block min-w-0 sm:col-span-1">
           <span className="mb-1.5 block text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-navy/55">
             Phone
           </span>
@@ -140,7 +140,7 @@ export function ContactInquiryForm() {
           ) : null}
         </label>
 
-        <label className="block sm:col-span-2">
+        <label className="block min-w-0 sm:col-span-2">
           <span className="mb-1.5 block text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-navy/55">
             Property interest
           </span>
@@ -171,7 +171,7 @@ export function ContactInquiryForm() {
           ) : null}
         </label>
 
-        <label className="block sm:col-span-2">
+        <label className="block min-w-0 sm:col-span-2">
           <span className="mb-1.5 block text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-navy/55">
             Message
           </span>
@@ -205,9 +205,9 @@ export function ContactInquiryForm() {
       <div className="mt-5 flex flex-col gap-3">
         <button
           type="submit"
-          className="inline-flex items-center justify-center gap-2 rounded-sm bg-[#25D366] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#1EBE57] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#25D366]"
+          className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-sm bg-[#25D366] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#1EBE57] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#25D366]"
         >
-          <MessageCircle className="h-4 w-4" aria-hidden />
+          <WhatsAppIcon className="h-5 w-5" />
           Continue on WhatsApp
         </button>
         <p id="inquiry-whatsapp-note" className="text-xs leading-relaxed text-slate">

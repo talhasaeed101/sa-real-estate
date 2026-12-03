@@ -27,7 +27,7 @@ export function SectionHeading({
       {eyebrow ? (
         <p
           className={cn(
-            "text-xs font-semibold uppercase tracking-[0.28em]",
+            "text-xs font-semibold uppercase tracking-[0.2em] sm:tracking-[0.28em]",
             tone === "light" ? "text-royal" : "text-white/60",
           )}
         >
@@ -36,7 +36,7 @@ export function SectionHeading({
       ) : null}
       <h2
         className={cn(
-          "mt-3 font-display text-3xl leading-tight sm:text-4xl lg:text-[2.75rem]",
+          "mt-3 break-words font-display text-[1.75rem] leading-tight sm:text-4xl lg:text-[2.75rem]",
           tone === "light" ? "text-navy" : "text-white",
         )}
       >

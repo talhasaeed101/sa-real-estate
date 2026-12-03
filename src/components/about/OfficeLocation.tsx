@@ -5,7 +5,7 @@ import { SITE } from "@/lib/constants";
 export function OfficeLocation() {
   return (
     <section className="border-t border-cloud bg-mist/40 py-12 sm:py-16">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
         <Reveal>
           <div className="mb-6 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
             <div>

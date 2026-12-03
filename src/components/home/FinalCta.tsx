@@ -25,9 +25,9 @@ export function FinalCta() {
             <WhatsAppButton
               label="Chat on WhatsApp"
               message={`Hello ${SITE.shortName}, I would like help finding a property in ${SITE.markets.join(" or ")}.`}
-              className="min-w-[14rem]"
+              className="w-full max-w-sm"
             />
-            <p className="text-sm text-slate">
+            <p className="max-w-sm text-sm leading-relaxed text-slate">
               WhatsApp:{" "}
               <a
                 href={SITE.whatsapp.url}
@@ -37,7 +37,7 @@ export function FinalCta() {
               >
                 {SITE.whatsapp.display}
               </a>
-              {" · "}
+              <span className="mx-1.5 text-slate/50">·</span>
               Phone:{" "}
               <a
                 href={SITE.phone.telHref}
