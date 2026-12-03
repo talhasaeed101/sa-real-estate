@@ -3,16 +3,14 @@ import { Suspense } from "react";
 import { PropertiesExplorer } from "@/components/properties/PropertiesExplorer";
 import { PropertiesHero } from "@/components/properties/PropertiesHero";
 import { SITE } from "@/lib/constants";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "Properties",
-  description: `Explore sample residential, commercial, and investment property presentations from ${SITE.name} across Islamabad and Rawalpindi. Inquire on WhatsApp for tailored assistance.`,
-  openGraph: {
-    title: `Explore Properties | ${SITE.shortName}`,
-    description:
-      "Discover residential, commercial and investment opportunities in Islamabad & Rawalpindi.",
-  },
-};
+  description: `Explore residential, commercial, and investment property opportunities with ${SITE.name} across Islamabad and Rawalpindi. Inquire on WhatsApp for tailored assistance.`,
+  path: "/properties",
+  imageAlt: `${SITE.shortName} properties in Islamabad and Rawalpindi`,
+});
 
 function PropertiesExplorerFallback() {
   return (
