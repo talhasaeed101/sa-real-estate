@@ -2,14 +2,28 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { PropertiesExplorer } from "@/components/properties/PropertiesExplorer";
 import { PropertiesHero } from "@/components/properties/PropertiesHero";
-import { SITE } from "@/lib/constants";
-import { createPageMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
+import {
+  PROPERTIES_DESCRIPTION,
+  PROPERTIES_TITLE,
+  buildBreadcrumbList,
+  createPageMetadata,
+} from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Properties",
-  description: `Explore residential, commercial, and investment property opportunities with ${SITE.name} across Islamabad and Rawalpindi. Inquire on WhatsApp for tailored assistance.`,
+  title: PROPERTIES_TITLE,
+  description: PROPERTIES_DESCRIPTION,
   path: "/properties",
-  imageAlt: `${SITE.shortName} properties in Islamabad and Rawalpindi`,
+  absoluteTitle: true,
+  imageAlt:
+    "Sample property presentations for houses, plots, and commercial spaces in Islamabad and Rawalpindi",
+  keywords: [
+    "properties in Islamabad",
+    "properties in Rawalpindi",
+    "houses for sale Islamabad",
+    "plots Rawalpindi",
+    "commercial properties Islamabad",
+  ],
 });
 
 function PropertiesExplorerFallback() {
@@ -31,6 +45,12 @@ function PropertiesExplorerFallback() {
 export default function PropertiesPage() {
   return (
     <>
+      <JsonLd
+        data={buildBreadcrumbList([
+          { name: "Home", path: "/" },
+          { name: "Properties", path: "/properties" },
+        ])}
+      />
       <PropertiesHero />
       <Suspense fallback={<PropertiesExplorerFallback />}>
         <PropertiesExplorer />

@@ -11,7 +11,7 @@ export function CompanyIntro() {
           <div className="relative aspect-[5/4] overflow-hidden">
             <Image
               src="/images/home/about-preview.jpg"
-              alt="Premium residence representing S.A Real Estate services"
+              alt="Premium residence representing S.A Real Estate and Builders property services in Islamabad"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"

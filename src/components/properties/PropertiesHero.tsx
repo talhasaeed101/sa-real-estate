@@ -22,14 +22,15 @@ export function PropertiesHero() {
         </nav>
 
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-royal sm:tracking-[0.28em]">
-          Listings
+          Islamabad &amp; Rawalpindi
         </p>
         <h1 className="mt-3 break-words font-display text-[2rem] leading-tight text-navy sm:text-5xl lg:text-[3.25rem]">
-          Explore Properties
+          Properties in Islamabad &amp; Rawalpindi
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate sm:text-lg">
-          Discover residential, commercial and investment opportunities in
-          Islamabad &amp; Rawalpindi.
+          Explore sample houses, plots, and commercial property presentations —
+          then inquire with S.A Real Estate and Builders for guidance across the
+          twin cities.
         </p>
         <p className="mt-4 inline-flex max-w-full rounded-sm border border-royal/20 bg-royal/5 px-3 py-1.5 text-xs font-medium leading-relaxed text-royal">
           Sample / demo listings for presentation — not live inventory

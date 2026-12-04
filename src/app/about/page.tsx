@@ -6,19 +6,38 @@ import { CompanyIntro } from "@/components/about/CompanyIntro";
 import { ContactSection } from "@/components/about/ContactSection";
 import { OfficeLocation } from "@/components/about/OfficeLocation";
 import { OfficeShowcase } from "@/components/about/OfficeShowcase";
-import { SITE } from "@/lib/constants";
-import { createPageMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
+import {
+  ABOUT_DESCRIPTION,
+  ABOUT_TITLE,
+  buildBreadcrumbList,
+  createPageMetadata,
+} from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "About & Contact",
-  description: `About ${SITE.name}. Visit Office No. 3–4, Elanza Mall & Residencia, Gulberg Greens, Islamabad. Call ${SITE.phone.display} or WhatsApp ${SITE.whatsapp.display}.`,
+  title: ABOUT_TITLE,
+  description: ABOUT_DESCRIPTION,
   path: "/about",
-  imageAlt: `${SITE.shortName} office and contact in Gulberg Greens, Islamabad`,
+  absoluteTitle: true,
+  imageAlt:
+    "S.A Real Estate and Builders office and contact in Gulberg Greens, Islamabad",
+  keywords: [
+    "S.A Real Estate and Builders",
+    "property dealers Islamabad",
+    "real estate office Gulberg Greens",
+    "contact real estate Rawalpindi",
+  ],
 });
 
 export default function AboutPage() {
   return (
     <>
+      <JsonLd
+        data={buildBreadcrumbList([
+          { name: "Home", path: "/" },
+          { name: "About & Contact", path: "/about" },
+        ])}
+      />
       <AboutHero />
       <CompanyIntro />
       <AboutServices />

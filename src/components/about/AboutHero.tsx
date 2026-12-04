@@ -23,15 +23,15 @@ export function AboutHero() {
         </nav>
 
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-royal sm:tracking-[0.28em]">
-          {SITE.shortName}
+          Property dealers · Twin cities
         </p>
         <h1 className="mt-3 max-w-3xl break-words font-display text-[2rem] leading-tight text-navy sm:text-5xl lg:text-[3.25rem]">
-          About &amp; Contact
+          About {SITE.shortName}
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate sm:text-lg">
-          Learn how {SITE.name} supports property journeys across{" "}
-          {SITE.markets.join(" & ")}, and reach our team at Gulberg Greens,
-          Islamabad.
+          {SITE.name} helps clients buy, sell, and explore property across{" "}
+          {SITE.markets.join(" & ")}. Visit our Gulberg Greens office or reach
+          us by phone and WhatsApp.
         </p>
       </div>
     </section>

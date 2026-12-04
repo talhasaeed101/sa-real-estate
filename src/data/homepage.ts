@@ -7,7 +7,7 @@ export const PROPERTY_CATEGORIES: PropertyCategory[] = [
     description: "Homes and apartments suited to modern living across the twin cities.",
     href: "/properties?category=residential",
     image: "/images/home/category-residential.jpg",
-    imageAlt: "Modern residential home exterior",
+    imageAlt: "Modern residential house exterior in Islamabad style neighbourhood",
   },
   {
     id: "commercial",
@@ -15,7 +15,7 @@ export const PROPERTY_CATEGORIES: PropertyCategory[] = [
     description: "Offices, shops, and business spaces positioned for growth.",
     href: "/properties?category=commercial",
     image: "/images/home/category-commercial.jpg",
-    imageAlt: "Contemporary commercial office interior",
+    imageAlt: "Commercial office and business space interior for Islamabad and Rawalpindi",
   },
   {
     id: "plots",
@@ -23,7 +23,7 @@ export const PROPERTY_CATEGORIES: PropertyCategory[] = [
     description: "Residential and commercial plots for building your next project.",
     href: "/properties?category=plots",
     image: "/images/home/category-plots.jpg",
-    imageAlt: "Open land suitable for development",
+    imageAlt: "Open plot of land suitable for residential or commercial development",
   },
   {
     id: "investment",
@@ -31,7 +31,7 @@ export const PROPERTY_CATEGORIES: PropertyCategory[] = [
     description: "Curated options for long-term value in Islamabad and Rawalpindi.",
     href: "/properties?category=investment",
     image: "/images/home/category-investment.jpg",
-    imageAlt: "City skyline representing investment potential",
+    imageAlt: "Islamabad and Rawalpindi cityscape representing property investment potential",
   },
 ];
 
@@ -119,6 +119,6 @@ export const HOME_COPY = {
   },
   finalCta: {
     heading: "Let's Find Your Next Property",
-    body: "Share what you are looking for and connect with our team directly on WhatsApp.",
+    body: "Looking for a house, plot, or commercial space in Islamabad or Rawalpindi? Share what you need and connect with S.A Real Estate and Builders on WhatsApp.",
   },
 } as const;

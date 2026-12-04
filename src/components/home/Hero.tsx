@@ -14,7 +14,7 @@ export function Hero() {
     <section className="relative isolate min-h-[min(100svh,52rem)] overflow-hidden bg-navy text-white sm:min-h-[min(92vh,56rem)]">
       <Image
         src="/images/home/hero-front-elevation.jpg"
-        alt="Premium modern Pakistani residential front elevation at dusk — Islamabad and Rawalpindi style home"
+        alt="Modern Pakistani house front elevation at dusk — real estate in Islamabad and Rawalpindi"
         fill
         priority
         sizes="100vw"

@@ -16,6 +16,13 @@ export const metadata: Metadata = createPageMetadata({
   description: HOME_DESCRIPTION,
   path: "/",
   absoluteTitle: true,
+  keywords: [
+    "real estate in Islamabad",
+    "real estate in Rawalpindi",
+    "S.A Real Estate and Builders",
+    "property dealers Islamabad",
+    "houses plots commercial properties",
+  ],
 });
 
 export default function HomePage() {

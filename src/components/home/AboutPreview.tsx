@@ -12,7 +12,7 @@ export function AboutPreview() {
           <div className="relative aspect-[4/5] overflow-hidden sm:aspect-[5/4] lg:aspect-[4/5]">
             <Image
               src="/images/home/about-preview.jpg"
-              alt="Elegant modern home exterior representing S.A Real Estate"
+              alt="Elegant modern home exterior representing S.A Real Estate and Builders in Islamabad and Rawalpindi"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"

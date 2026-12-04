@@ -8,7 +8,7 @@ export const OFFICE_GALLERY = [
   {
     id: "office-2",
     src: "/images/office/office-2.jpeg",
-    alt: "Executive desk area at S.A Real Estate and Builders office",
+    alt: "Executive desk area at S.A Real Estate and Builders office in Gulberg Greens, Islamabad",
     featured: false,
   },
   {
